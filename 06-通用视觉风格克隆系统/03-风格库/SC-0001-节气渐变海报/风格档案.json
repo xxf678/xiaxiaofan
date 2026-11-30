@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.1",
+  "name": {
+    "zh": "马卡龙弥散渐变节气海报",
+    "en": "Pastel diffusion solar-term poster"
+  },
+  "locks": [
+    {
+      "dimension": "A1",
+      "zh": "纸面编辑海报，以几何叠色插画和窄边栏编排信息。",
+      "en": "Editorial poster with layered geometric illustration and a narrow information rail.",
+      "evidence": "图 1：白底边栏和右侧大幅插画分列。",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "几何叠色海报与窄边栏"
+    },
+    {
+      "dimension": "B1",
+      "zh": "白与奶油黄作底，钴蓝用于文字与细线。以青蓝大色面为骨架，粉和浅绿柔雾过渡。暖黄只作小面积强调。",
+      "en": "Use white and pale butter for the ground, cobalt for lettering and hairlines, broad cyan fields, misty pink-to-green transitions, and restrained warm yellow accents.",
+      "evidence": "图 1：对照左栏文字、右侧淡黄底板和中央几组粉青色面。",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "奶油白底配钴蓝与粉青柔雾"
+    },
+    {
+      "dimension": "B2",
+      "zh": "以叠色明暗提示前后，不加入强投影或戏剧化明暗。",
+      "en": "Use light-dark relationships in overlaps for depth, without heavy shadows or dramatic lighting.",
+      "evidence": "图 1：中央多层色块交叠，可分辨叠压位置；没有强投影。",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "用叠色提示前后"
+    },
+    {
+      "dimension": "B3",
+      "zh": "约 5:7 竖版。白底，左侧约五分之一作标题与文字区，标题逐字竖排。右上日期或短索引。右侧淡黄直角底板承托可越界的插画，底部一行细线方框图符。",
+      "en": "Portrait around 5:7 on white. Reserve the left fifth for a stacked vertical title and text. Put a small date or index at top right. Use a square-corner pale butter panel beneath overlapping illustration and a single bottom row of thin square icon frames.",
+      "evidence": "图 1：左栏约占五分之一，淡黄底板约从 x496 到 x1296，图符组约从 x510 到 x1077。",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "左栏竖题与右侧直角底板"
+    },
+    {
+      "dimension": "B4",
+      "zh": "用主体组、中型陪衬和小图符建立三种尺度。短题单字约为图宽的 11–14%，底部四个方框总宽约四成。",
+      "en": "Use three scales for hero motifs, supporting forms, and small symbols. A short title glyph spans about 11–14% of the width, and the four bottom frames span about two fifths.",
+      "evidence": "图 1：左题单字约 160 像素，图宽 1440 像素，底部图符组约 567 像素。",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "大中小三级尺度"
+    },
+    {
+      "dimension": "C1",
+      "zh": "以有机圆润轮廓和直角短矩形交错，细绿椭圆、细白边和竖向细杆分隔图形。标题采用钴蓝高反差中文衬线感，小字明显降级。",
+      "en": "Alternate rounded biomorphic silhouettes and crisp rectangles. Separate forms with green elliptical hairlines, white contour accents and vertical stems. Use high-contrast cobalt display lettering and much smaller annotations.",
+      "evidence": "图 1：中下部椭圆跨多个色面，左边栏大题与日期、图注分级明确。",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "圆团直条相间配细线钴蓝字"
+    },
+    {
+      "dimension": "C2",
+      "zh": "插画内渐变柔和，形状边缘清楚，局部细白描边说明叠压边界。",
+      "en": "Keep internal gradients diffuse and contours legible; use selected thin white strokes to indicate layering.",
+      "evidence": "图 1：部分蓝色有机轮廓带细白边，粉绿色过渡主要在图形内部。",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "形边清晰内里渐变"
+    },
+    {
+      "dimension": "C3",
+      "zh": "细节聚集在主图和标志性小图符。外围保持简洁，只用短标注和少量细线。",
+      "en": "Concentrate detail in the hero illustration and signature small pictograms. Keep the perimeter restrained with short captions and a few hairlines.",
+      "evidence": "图 1：中央图符和色面明显多于外围白区。",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "主图细刻边缘留白"
+    },
+    {
+      "dimension": "C4",
+      "zh": "大色面使用低对比弥散渐变和半透明叠色，图形保持轻盈的编辑插画质感。",
+      "en": "Use low-contrast diffusion gradients and translucent color overlaps to retain an airy editorial finish.",
+      "evidence": "图 1：上方较大的圆面及中央主体均呈粉到浅绿的柔和过渡。",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "半透明低对比弥散叠色"
+    },
+    {
+      "dimension": "D1",
+      "zh": "新主题物先简化为可辨几何轮廓，再分别担任主视觉、局部装饰与末端图符。",
+      "en": "Reduce new subject matter to recognizable geometric silhouettes, assigning motifs to the hero visual, accents, and final pictograms.",
+      "evidence": "图 1：主图与底部小图符有对应的轮廓语汇。",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "inference",
+      "short_zh": "物件几何化并按职责分组"
+    },
+    {
+      "dimension": "E1",
+      "zh": "让中央偏右保持较密的主画；标题、日期和图符组之间留出清晰空隙。",
+      "en": "Keep the main illustration dense and right of center, with clear gaps between the title, date and symbol group.",
+      "evidence": "图 1：右侧及中部图形密集，边栏和组间有连续白区。",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "图密在中心外侧留白"
+    },
+    {
+      "dimension": "E2",
+      "zh": "竖排钴蓝大题形成入口，主图中的高对比大色面承接，下方图符提供收束。",
+      "en": "Lead with the bold vertical cobalt title, move to large high-contrast illustration fields, then close with the pictogram row.",
+      "evidence": "图 1：左栏大题、右中主画和底部统一图符组构成三个明显的视觉重心。",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "inference",
+      "short_zh": "竖题引入主图图符收束"
+    },
+    {
+      "dimension": "E3",
+      "zh": "以圆润团块对照笔直短色条和方框，通过细斜向轨迹连起大形。",
+      "en": "Contrast rounded masses with linear strips and square frames, threading the large shapes with thin diagonal paths.",
+      "evidence": "图 1：绿色细椭圆穿过弥散团块，与水平矩形条形成方向对照。",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "柔圆大形对照直线方框"
+    }
+  ],
+  "adapt": [
+    {
+      "zh": "按给定主题重画物象和小图符，题字沿左栏排版。缺日期和小字资料时留白。",
+      "en": "Redraw motifs and small symbols for the target topic, setting the title in the left rail. Leave unspecified dates and captions blank."
+    }
+  ],
+  "avoid": [
+    {
+      "zh": "满幅棕橙色、写实摄影、粗重阴影、擅自增加日期或英文副标题。",
+      "en": "All-over brown and orange, photorealism, heavy shadows, or added dates and English subtitles."
+    }
+  ],
+  "uncertainty": [
+    {
+      "zh": "单幅参考支持作品级规则。字体名称、留白及主体总面积未经可靠测量。",
+      "en": "One reference supports artwork-level rules. Typeface identity and total negative-space and subject areas were not independently measured."
+    }
+  ],
+  "anchors": [
+    "B3",
+    "B1",
+    "C4",
+    "C1",
+    "E1"
+  ],
+  "parameters": {
+    "palette": [],
+    "negative_space": null,
+    "subject_area": null
+  },
+  "exclusions": [
+    {
+      "zh": "立夏",
+      "en": "Beginning of Summer"
+    }
+  ],
+  "bridge": {
+    "color": {
+      "zh": "新主题点色只放在原强调色的局部位置。",
+      "en": "Use new accent colors only in the original accent roles."
+    },
+    "material": {
+      "zh": "即使新物件具备写实质感，也用透明叠色和平面剪影表现。",
+      "en": "Translate new surface qualities into translucent overlaps and flat silhouettes."
+    },
+    "space": {
+      "zh": "多对象按主次与尺度归组。更长的题字沿左栏重排。",
+      "en": "Group extra objects by priority and scale. Reflow longer titles within the left-hand rail."
+    },
+    "focus": {
+      "zh": "以题字和新主题主形建立前两处落点。",
+      "en": "Make the title and the new hero silhouette the first two points of attention."
+    }
+  },
+  "sources": [
+    {
+      "id": "REF-1",
+      "sha256": "63b01b6ba755adfef365b4d06ba93429d4887f8946a57c634f0733fc3421f718"
+    }
+  ]
+}
