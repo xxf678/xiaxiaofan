@@ -31,3 +31,4 @@
 - [04｜RAWGraphs 源码与图表风格研究](04-RAWGraphs源码与图表风格研究/README.md)
 - [05｜Gestalt 格式塔设计原则](05-Gestalt格式塔设计原则/README.md)
 - [06｜XXX 主题信息图形设计](06-XXX主题信息图形设计/README.md)
+- [07｜独立视觉风格克隆系统](07-通用视觉风格克隆系统/README.md)
