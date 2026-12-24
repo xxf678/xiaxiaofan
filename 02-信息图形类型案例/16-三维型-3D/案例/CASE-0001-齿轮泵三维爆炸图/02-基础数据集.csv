@@ -1,0 +1,9 @@
+﻿部件,位置,作用分组
+Case cover,左,壳体
+Case seal,左中,密封
+Drive gear,中上,传动
+Idler gear,中下,传动
+Bushings,中右,支承
+Case,右,壳体
+Drive shaft,右上,传动
+Shaft seal,右上,密封
