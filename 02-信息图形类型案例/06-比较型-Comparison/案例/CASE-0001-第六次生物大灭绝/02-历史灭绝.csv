@@ -1,0 +1,13 @@
+group_id,species_count,source_statement,since_year
+mollusks,327,numeric_label,1500
+birds,136,numeric_label,1500
+flowering,110,numeric_label,1500
+mammals,79,numeric_label,1500
+fishes,68,numeric_label,1500
+insects,60,numeric_label,1500
+amphibians,39,numeric_label,1500
+reptiles,22,numeric_label,1500
+crustaceans,12,numeric_label,1500
+nonflowering,10,numeric_label,1500
+other,2,numeric_label,1500
+arachnids,,No known arachnid extinctions.,1500

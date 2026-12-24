@@ -1,0 +1,13 @@
+group_id,label_en,label_zh,panel,symbol_id,silhouette_observed
+birds,Birds,鸟类,upper,symbol_birds,飞鸟
+mammals,Mammals,哺乳类,upper,symbol_mammals,大型猫科动物侧影
+amphibians,Amphibians,两栖类,upper,symbol_amphibians,蛙形
+arachnids,Arachnids,蛛形类,middle,,仅据文字确认类群
+insects,Insects,昆虫,middle,symbol_insects,虫形
+other,Other,其他类群,middle,symbol_other,蘑菇形
+crustaceans,Crustaceans,甲壳类,middle,symbol_crustaceans,虾形
+nonflowering,Nonflowering plants,非开花植物,middle,symbol_nonflowering,蕨叶形
+flowering,Flowering plants,开花植物,middle,symbol_flowering,枫叶形
+mollusks,Mollusks,软体动物,middle,symbol_mollusks,螺形
+fishes,Fishes,鱼类,middle,symbol_fishes,鱼形
+reptiles,Reptiles,爬行类,middle,symbol_reptiles,蜥蜴形
