@@ -1,9 +1,16 @@
-﻿国家名,相对字号组,位置
-India,最大组,上中
-China,最大组,中部
-United States,次大组,中下
-Indonesia,中等,下部
-Brazil,中等,左侧竖排
-Russia,中等,上部
-Nigeria,中等,上部
-Bangladesh,中等,下部
+﻿图面词,ISO3,方向
+India,IND,H
+China,CHN,H
+UnitedStates,USA,H
+Indonesia,IDN,H
+Brazil,BRA,V
+Pakistan,PAK,V
+Bangladesh,BGD,H
+Russia,RUS,H
+Nigeria,NGA,H
+Japan,JPN,H
+Mexico,MEX,V
+Philippines,PHL,H
+Germany,DEU,H
+Ethiopia,ETH,H
+UnitedKingdom,GBR,H

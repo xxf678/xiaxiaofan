@@ -1,7 +1,8 @@
-﻿图面分区,时层相对位置,图面特征
-植物,下部,窄基部
-植物,中部,多支展开
-植物,上部,多组叶冠
-动物,下部,多条基线
-动物,中部,并列分支
-动物,上部,冠状顶端
+﻿自上序,原图分期
+1,Historic
+2,Tertiary
+3,Cretaceous
+4,Oolitic
+5,Saliferous
+6,Carboniferous
+7,Graywacke

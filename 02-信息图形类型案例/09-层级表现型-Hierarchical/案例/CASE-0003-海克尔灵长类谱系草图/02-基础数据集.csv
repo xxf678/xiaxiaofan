@@ -1,5 +1,11 @@
-﻿可读标签,位置,图形角色
-Homo,上部中央,端部文字
-Platyrrhinae,中左,分群标记
-Catarrhinae,中右,分群标记
-Primates,下部,基部标记
+﻿键,图面标签,区域
+root,基部,底
+L,Lemuravida,左下
+R,Lemuromorpha,右下
+P,Platyrrhinae,左中
+C,Catarrhinae,右中
+G,Gorilla,左上
+H,Homo sapiens,中上
+Y,Hylobates,右上
+A,Ateles,左中
+B,Cebus,左中

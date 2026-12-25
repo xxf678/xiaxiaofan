@@ -1,9 +1,12 @@
-﻿部件,位置,作用分组
-Case cover,左,壳体
-Case seal,左中,密封
-Drive gear,中上,传动
-Idler gear,中下,传动
-Bushings,中右,支承
-Case,右,壳体
-Drive shaft,右上,传动
-Shaft seal,右上,密封
+﻿键,英文标签,图面分区
+A,Case cover,外壳
+B,Case seal,密封
+C,Drive gear,传动
+D,Idler gear,传动
+E,Bushings,支承
+F,Case,外壳
+G,Suction port,接口
+H,Pressure port,接口
+I,Mounting flange,安装
+J,Seal,密封
+K,Drive shaft,传动

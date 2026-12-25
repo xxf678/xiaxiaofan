@@ -1,6 +1,22 @@
-﻿行段,文字样本,空间角色
-塔尖,S,顶点
-中部,PARIS,横向拓宽
-下部,TOUJOURS,塔身下缘
-左脚,LEM,左侧支撑
-右脚,ANDS,右侧支撑
+﻿行号,区域,文段
+1,中,S
+2,中,A
+3,中,LUT
+4,中,M
+5,中,O N
+6,中,D E
+7,中,DONT
+8,中,JE SUIS
+9,中,LA LAN
+10,中,GUE É
+11,中,LOQUEN
+12,中,TE QUESA
+13,中,BOUCHE
+14,中,O PARIS
+15,中,TIRE ET TIRERA
+16,左,TOU
+16,右,JOURS
+17,左,AUX
+17,右,A L
+18,左,LEM
+18,右,ANDS
