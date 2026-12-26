@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.1",
+  "name": {
+    "zh": "徽州建筑剖绘",
+    "en": "Section atlas"
+  },
+  "locks": [
+    {
+      "dimension": "A1",
+      "zh": "暖白纸面的剖切轴测图录",
+      "en": "Cutaway axonometric plate on warm ivory",
+      "evidence": "主图有两组平行退深线",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "建筑图录"
+    },
+    {
+      "dimension": "B1",
+      "zh": "青黑主线、深青量值、朱红定位、小面积金色",
+      "en": "Dark slate contours, teal measures, vermilion keys and sparse gold",
+      "evidence": "抽取源文件填色",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "青黛朱砂"
+    },
+    {
+      "dimension": "B2",
+      "zh": "顶面浅，侧面冷暗，檐下收深",
+      "en": "Light tops, cool shaded sides and dark recesses",
+      "evidence": "台基的顶侧面",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "明暗分面"
+    },
+    {
+      "dimension": "B3",
+      "zh": "主体在上，中部功能成组，底部共尺",
+      "en": "Hero above, details in a row, aligned scales below",
+      "evidence": "三个阅读编号",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "三段阅读"
+    },
+    {
+      "dimension": "B4",
+      "zh": "解剖可放大，量值视图必须统一图尺",
+      "en": "Free detail enlargement, fixed scale for comparisons",
+      "evidence": "比较区两边使用相同比例",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "比例隔离"
+    },
+    {
+      "dimension": "C1",
+      "zh": "细密排线随面转折，标题用宋体",
+      "en": "Hatching follows planes with a serif headline",
+      "evidence": "上部排线与标题",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "细线分格"
+    },
+    {
+      "dimension": "C2",
+      "zh": "折线带浅边，末端圆点与背景分离",
+      "en": "Light halo around elbow leaders with terminal dots",
+      "evidence": "七处构件注记",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "衬边引线"
+    },
+    {
+      "dimension": "C3",
+      "zh": "远处减线，转角与接缝清晰",
+      "en": "Simplify distant edges and clarify intersections",
+      "evidence": "原图线条缩小时有叠合风险",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "design_choice",
+      "short_zh": "局部精修"
+    },
+    {
+      "dimension": "C4",
+      "zh": "平涂色块与可编辑矢量细纹",
+      "en": "Flat matte fields and editable vector textures",
+      "evidence": "源图没有摄影纹理",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "哑光纸感"
+    },
+    {
+      "dimension": "D1",
+      "zh": "切去近侧界面，留出内部观察路径",
+      "en": "Remove near surfaces to expose inner voids",
+      "evidence": "前方与右侧降低",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "保留空腔"
+    },
+    {
+      "dimension": "E1",
+      "zh": "纹理集中在物体上，标签四周留白",
+      "en": "Concentrate detail on objects, keep labels clear",
+      "evidence": "两侧标签走廊",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "疏密对比"
+    },
+    {
+      "dimension": "E2",
+      "zh": "中部负形为主，朱色定位为辅",
+      "en": "Central negative space, secondary red points",
+      "evidence": "主图中心空隙",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "焦点定位"
+    },
+    {
+      "dimension": "E3",
+      "zh": "硬边几何容纳柔和曲线",
+      "en": "Soft paths within firm geometry",
+      "evidence": "曲线与矩形分区",
+      "tentative": false,
+      "state": "active",
+      "evidence_kind": "observation",
+      "short_zh": "曲直对照"
+    }
+  ],
+  "adapt": [
+    {
+      "zh": "可替换研究对象与注记",
+      "en": "Adapt subject and labels"
+    }
+  ],
+  "avoid": [
+    {
+      "zh": "禁止透视变形量值图或补造数字",
+      "en": "No perspective in charts or invented data"
+    }
+  ],
+  "uncertainty": [
+    {
+      "zh": "未实测留白率",
+      "en": "Negative space not measured"
+    }
+  ],
+  "anchors": [
+    "A1",
+    "B1",
+    "B3",
+    "C2",
+    "E2"
+  ],
+  "parameters": {
+    "palette": [
+      {
+        "hex": "#F7F4EA",
+        "role": "ground"
+      },
+      {
+        "hex": "#203638",
+        "role": "text"
+      },
+      {
+        "hex": "#137976",
+        "role": "primary"
+      },
+      {
+        "hex": "#B7472A",
+        "role": "accent"
+      },
+      {
+        "hex": "#B36C34",
+        "role": "secondary"
+      }
+    ],
+    "negative_space": null,
+    "subject_area": null
+  },
+  "exclusions": [
+    {
+      "zh": "西递",
+      "en": "Xidi"
+    },
+    {
+      "zh": "天井",
+      "en": "skywell"
+    },
+    {
+      "zh": "马头墙",
+      "en": "horse head wall"
+    }
+  ],
+  "bridge": {
+    "color": {
+      "zh": "青黑主线、深青量值、朱红定位、小面积金色",
+      "en": "Dark slate contours, teal measures, vermilion keys and sparse gold"
+    },
+    "material": {
+      "zh": "平涂色块与可编辑矢量细纹",
+      "en": "Flat matte fields and editable vector textures"
+    },
+    "space": {
+      "zh": "主体在上，中部功能成组，底部共尺",
+      "en": "Hero above, details in a row, aligned scales below"
+    },
+    "focus": {
+      "zh": "中部负形为主，朱色定位为辅",
+      "en": "Central negative space, secondary red points"
+    }
+  },
+  "sources": [
+    {
+      "id": "REF-1",
+      "sha256": "ad54afae1d837b9705cadb97aa4c071232d58c72b5ba30757c58c56944d87372"
+    }
+  ]
+}
