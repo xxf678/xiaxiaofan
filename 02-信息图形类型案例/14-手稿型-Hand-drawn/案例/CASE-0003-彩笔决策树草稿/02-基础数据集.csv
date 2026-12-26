@@ -1,0 +1,6 @@
+﻿分支标记,标示百分数,局部位置
+major prob,20,上方首叉
+minor prob,50,中部首叉
+no prob,30,下方首叉
+negative,35,上部二叉
+positive,65,上部二叉

@@ -1,0 +1,15 @@
+﻿上级,下级,示范
+Parallel,Orthographic,正投影分支
+Parallel,Oblique,斜投影分支
+Orthographic,Multiview,多面平视
+Orthographic,Axonometric,轴测
+Axonometric,Isometric,等轴
+Axonometric,Dimetric,二轴
+Axonometric,Trimetric,三轴
+Oblique,Cabinet,斜体块
+Oblique,Cavalier,斜体块
+Oblique,Military,斜体块
+Perspective,1-point,单点
+Perspective,2-point,两点
+Perspective,3-point,三点
+Perspective,Curvilinear,曲线
